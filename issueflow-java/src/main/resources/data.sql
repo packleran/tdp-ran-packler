@@ -1,0 +1,1 @@
+-- No seed data is required. Production schema is managed by Flyway migrations.
